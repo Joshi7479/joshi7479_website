@@ -55,9 +55,9 @@ header {
 }
 
 .sidebar {
-    width: 240px;
+    width: 140px;
     background: #1b1b1b;
-    padding: 16px;
+    padding: 10px;
     overflow: hidden;
     white-space: nowrap;
     transition: width 0.3s ease, padding 0.3s ease;
@@ -78,9 +78,9 @@ header {
     margin-bottom: 10px;
 }
 
-#menu-toggle:checked ~ .layout .sidebar {
+#menu-toggle:not(:checked) ~ .layout .sidebar {
     width: 0;
-    padding: 16px 0;
+    padding: 10px 0;
 }
 
 .content {
@@ -91,5 +91,17 @@ header {
 .title {
     font-weight: bold;
     font-size: large;
+    color: #00F0F0;
+}
+
+.terminallike {
+    font-size: small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: left;
+    align-self: start;
+}
+
+a {
     color: #00F0F0;
 }

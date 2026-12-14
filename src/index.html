@@ -1,31 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="css/style.css" rel="stylesheet">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <link href="projects/css/style.css" rel="stylesheet">
     <title>Joshi7479</title>
 </head>
 <body>
+<input type="checkbox" id="menu-toggle">
 <header>
     <label for="menu-toggle" class="menu-btn">☰</label>
-    <p>Hello world! This is the official side of Joshi7479</p>
-    <a href="https://www.github.com/joshi7479" class="btn">Visit me on GitHub!</a>
+    <p>Hello world! This is the official site of Joshi7479</p>
 </header>
-
-<input type="checkbox" id="menu-toggle">
 
 <div class="layout">
     <aside class="sidebar">
         <nav>
             <ul>
+                <p>Home</p>
                 <li><a href="/projects">Projects</a></li>
+                <li><a href="https://www.github.com/joshi7479">GitHub</a></li>
+                <li><a href="https://github.com/Joshi7479/joshi7479_website">Source code</a></li>
             </ul>
         </nav>
     </aside>
 
     <main class="content">
-        <p class="title">Hello World! I´m Joshi7479 and I make my own software!</p>
+        <h1 class="title">Hello World! I'm Joshi7479 and I make my own software!</h1>
+        <br>
+        <a href="/projects" class="btn">See projects</a>
+        <br>
+        <p>Hi, this is my website where I want to show people my projects.</p>
+        <p id="whoami" class="terminallike">|</p>
+        <script>
+            function sleep(ms) {
+                return new Promise(resolve => setTimeout(resolve, ms));
+            }
+            async function example() {
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2></h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>|</h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2></h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>|</h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>wh|</h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>whoa|</h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>whoami|</h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>whoami</h2>";
+                await sleep(1000);
+                document.getElementById("whoami").innerHTML = "<h2>whoami|</h2>";
+            }
+            example();
+        </script>
     </main>
 </div>
 </body>
