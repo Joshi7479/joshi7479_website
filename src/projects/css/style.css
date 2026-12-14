@@ -37,7 +37,7 @@ header {
     background-color: #333333;
     color: #FFFFFF;
     padding: 8px 14px;
-    border-radius: 15px;
+    border-radius: 90px;
     user-select: none;
 }
 
@@ -52,6 +52,18 @@ header {
 .layout {
     display: flex;
     min-height: 100vh;
+}
+
+.card {
+    background-color: #1b1b1b;
+    border: solid #00F0F0;
+    border-radius: 10px;
+    max-width: 200mm;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    justify-content: center;
+    margin: 0 auto 16px;
 }
 
 .sidebar {
@@ -72,6 +84,13 @@ header {
     list-style: none;
     padding: 0;
     margin: 0;
+}
+
+.version {
+    background-color: #044949;
+    color: white;
+    border: solid #00F0F0;
+    border-radius: 90px;
 }
 
 .sidebar li {
@@ -95,7 +114,11 @@ header {
 }
 
 .terminallike {
-    font-size: small;
+    min-height:600px;
+    background-color: #1b1b1b;
+    border: solid #00F0F0;
+    border-radius: 10px;
+    font-size: large;
     font-style: normal;
     font-weight: normal;
     text-align: left;
