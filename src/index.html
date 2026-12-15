@@ -1,1 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <link href="style/style.css" rel="stylesheet">
+    <title>Joshi7479</title>
+</head>
+<body>
+<input type="checkbox" id="menu-toggle">
+<header>
+    <label for="menu-toggle" class="menu-btn">☰</label>
+    <p>Hello world! This is the official site of Joshi7479</p>
+</header>
 
+<div class="layout">
+    <aside class="sidebar">
+        <nav>
+            <ul>
+                <p>Home</p>
+                <li><a href="/about_me">About me</a></li>
+                <li><a href="/projects">Projects</a></li>
+                <li><a class="liinli" href="/projects/browser">Browser</a></li>
+                <li><a class="liinli" href="/projects/games">Games</a></li>
+                <li><a class="liinli" href="/projects/other">Other</a></li>
+                <li><a target="_blank" href="https://www.github.com/joshi7479">GitHub</a></li>
+                <li><a target="_blank" href="https://github.com/Joshi7479/joshi7479_website">Source code</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1 class="title">Hello World! Here you can visit the projects of Joshi7479!</h1>
+        <br>
+        <p>Hi, this is my website where I want to show people my projects.</p>
+        <br>
+        <a href="/games" class="btn">See my games</a>
+        <br>
+        <br>
+        <a href="/browser" class="btn">See my browser</a>
+        <br>
+        <br>
+        <a href="/other" class="btn">See my other projects</a>
+        <br>
+        <br>
+        <a href="/projects" class="btn">See all of my projects</a>
+        <br>
+        <br>
+        <p>Linux guys should understand this one...</p>
+        <p id="whoami" class="terminallike">visitor@joshi7479.fyi: </p>
+        <br>
+        <script>
+            function sleep(ms) {
+                return new Promise(resolve => setTimeout(resolve, ms));
+            }
+            var sleepms = 200;
+            var count = 0;
+            async function example() {
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: </h2>";
+                await sleep(2000);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: |</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: </h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: |</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: w|</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: wh|</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: who|</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoi</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whois</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoish</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe|</h2>";
+                while (count > 10) {
+                    await sleep(sleepms);
+                    document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe</h2>";
+                    await sleep(sleepms);
+                    document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe|</h2>";
+                    count++;
+                }
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe<br><br>Joshi7479|</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe<br><br>Joshi7479 is a hobby developer who makes|</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe<br><br>Joshi7479 is a hobby developer who makes free, open source apps|</h2>";
+                await sleep(sleepms);
+                document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe<br><br>Joshi7479 is a hobby developer who makes free, open source apps for android & Linux</h2>";
+                while (true) {
+                    await sleep(400);
+                    document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe<br><br>Joshi7479 is a hobby developer who makes free, open source apps for android & Linux|</h2>";
+                    await sleep(400);
+                    document.getElementById("whoami").innerHTML = "<h2>visitor@joshi7479.fyi: whoishe<br><br>Joshi7479 is a hobby developer who makes free, open source apps for android & Linux</h2>";
+                }
+            }
+            example();
+        </script>
+    </main>
+</div>
+<footer>
+    <p>Made by a human for humans.</p>
+</footer>
+</body>
+</html>

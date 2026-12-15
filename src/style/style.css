@@ -1,0 +1,148 @@
+body {
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #000000;
+    margin: 0;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #00F0F0;
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 15px;
+    border: solid #000000;
+}
+
+header {
+    text-align: left;
+    color: white;
+    background-color: #1b1b1b;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.menu-btn {
+    cursor: pointer;
+    background-color: #044949;
+    color: #FFFFFF;
+    padding: 8px 14px;
+    border-radius: 90px;
+    user-select: none;
+}
+
+.menu-btn:hover {
+    background-color: #078787;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: #1b1b1b;
+    border: solid #00F0F0;
+    border-radius: 10px;
+    max-width: 200mm;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+
+.sidebar {
+    width: 140px;
+    background: #1b1b1b;
+    padding: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: width 0.3s ease, padding 0.3s ease;
+}
+
+.sidebar a {
+    color: #00F0F0;
+    text-decoration: none;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.version {
+    background-color: #044949;
+    color: white;
+    border: solid #00F0F0;
+    border-radius: 90px;
+    padding: 4px 10px;
+    display: inline-block;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+#menu-toggle:not(:checked) ~ .layout .sidebar {
+    width: 0;
+    padding: 10px 0;
+}
+
+.content {
+    flex: 1;
+    padding: 16px;
+}
+
+.title {
+    font-weight: bold;
+    font-size: large;
+    color: #00F0F0;
+}
+
+.terminallike {
+    min-height:50px;
+    background-color: #1b1b1b;
+    border: solid #00F0F0;
+    border-radius: 10px;
+    font-size: large;
+    font-style: normal;
+    font-weight: normal;
+    text-align: left;
+    align-self: start;
+}
+
+a {
+    color: #00F0F0;
+}
+
+.sidebar li:has(> a.liinli) {
+    text-align: right;
+}
+
+.sidebar a.liinli {
+    display: inline-block;
+    padding: 4px 10px;
+    width: 70px;
+    margin-left: auto;
+    background-color: #044949;
+    color: #00F0F0;
+    border: solid #000000;
+    border-radius: 90px;
+    text-align: center;
+}
