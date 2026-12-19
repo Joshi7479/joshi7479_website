@@ -14,7 +14,7 @@ So lets start (This one is for Linux/Debian)!
 3. Bring all files into the directory you need.
 4. Lets start with the server setup: execute sudo nano /opt/webservers/server.py
 5. Copy the whole server.py into it.
-6. Now create a new file called webserver.env. (needed for the /administration side)
+6. Now create a new file called /etc/webserver.env. (needed for the /administration side)
 7. Write in it:
     WEB_USER=<you name>
     WEB_PASS=<your password>
