@@ -62,7 +62,7 @@
 
         const list = el("table", { style: "width:100%;border-collapse:collapse" });
         if (!data.entries.length) {
-            list.append(el("tr", {}, el("td", {}, el("em", {}, "Leer"))));
+            list.append(el("tr", {}, el("td", {}, el("em", {}, "Empty"))));
         }
         for (const e of data.entries) {
             const label = e.type === "dir"
@@ -102,7 +102,7 @@
         root.append(el("p", {}, file, " ", upBtn));
 
         const fname = el("input", { placeholder: "site.html" });
-        const content = el("textarea", { rows: 8, style: "width:100%", placeholder: "<!doctype html>…" });
+        const content = el("textarea", { rows: 8, style: "width:90%", placeholder: "<!doctype html>…" });
         const saveBtn = el("button", { textContent: "Save file" });
         saveBtn.onclick = () => run(() =>
             api("POST", "/save", { body: { path: current, name: fname.value, content: content.value } }));

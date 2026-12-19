@@ -1,0 +1,18 @@
+[Unit]
+Description=Website on Port 8095
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+ProtectSystem=strict
+ReadWritePaths=/var/www/testmeineseite
+EnvironmentFile=/etc/testwebserver.env
+ExecStart=/usr/bin/python3 /opt/webserver/testserver.py
+DynamicUser=yes
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
