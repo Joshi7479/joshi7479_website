@@ -1,7 +1,11 @@
+:root {
+    color-scheme: light dark;
+}
+
 body {
     text-align: center;
-    color: #FFFFFF;
-    background-color: #000000;
+    color: light-dark(#FFFFFF, #FFFFFF);
+    background-color: light-dark(#044949, #000000);
     margin: 0;
 }
 
@@ -13,18 +17,22 @@ img {
 .btn {
     display: inline-block;
     padding: 10px 20px;
-    background-color: #00F0F0;
-    color: #000000;
+    background-color: light-dark(#FFFFFF ,#044949);
+    color: light-dark(#000000, #FFFFFF);
     text-decoration: none;
     font-size: 16px;
     border-radius: 15px;
-    border: solid #000000;
+    border: solid #1b1b1b;
+}
+
+.btn:hover {
+    background-color: #078787;
 }
 
 header {
     text-align: left;
-    color: white;
-    background-color: #1b1b1b;
+    color: light-dark(black, white);
+    background-color: light-dark(#FFFFFF, #1b1b1b);
     border: none;
     display: flex;
     align-items: center;
@@ -55,28 +63,21 @@ header {
 }
 
 .card {
-    background-color: #1b1b1b;
-    border: solid #00F0F0;
+    background-color: light-dark(#00F0F0, #1b1b1b);
+    color: light-dark(black, white);
+    border: solid light-dark(#1b1b1b ,#044949);
     border-radius: 10px;
     max-width: 200mm;
     align-items: center;
     align-self: center;
     align-content: center;
     justify-content: center;
-    margin: 0 auto 16px;
-}
-
-.sidebar {
-    width: 140px;
-    background: #1b1b1b;
-    padding: 10px;
-    overflow: hidden;
-    white-space: nowrap;
-    transition: width 0.3s ease, padding 0.3s ease;
+    margin: 5px auto 16px;
+    border-spacing: 10px;
 }
 
 .sidebar a {
-    color: #00F0F0;
+    color: light-dark(#044949 ,#00F0F0);
     text-decoration: none;
 }
 
@@ -84,6 +85,10 @@ header {
     list-style: none;
     padding: 0;
     margin: 0;
+}
+
+.sidebar p {
+    color: light-dark(black, white);
 }
 
 .version {
@@ -112,29 +117,42 @@ header {
 .title {
     font-weight: bold;
     font-size: large;
-    color: #00F0F0;
+    color: light-dark(#00F0F0, #00F0F0);
+}
+
+a {
+    color: light-dark(#044949, #00F0F0);
 }
 
 .terminallike {
     min-height:50px;
     background-color: #1b1b1b;
-    border: solid #00F0F0;
+    border: solid light-dark(#1b1b1b, #044949);
     border-radius: 10px;
     font-size: large;
     font-style: normal;
     font-weight: normal;
     text-align: left;
     align-self: start;
-}
-
-a {
-    color: #00F0F0;
+    margin-inline-start: 16px;
 }
 
 .sidebar li:has(> a.liinli) {
     text-align: right;
 }
 
+.sidebar {
+    width: 140px;
+    background: light-dark(#FFFFFF, #1b1b1b);
+    padding: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: width 0.3s ease, padding 0.3s ease;
+}
+
+.sidebar a {
+    color: light-dark(#044949, #00F0F0);
+}
 .sidebar a.liinli {
     display: inline-block;
     padding: 4px 10px;
@@ -146,3 +164,4 @@ a {
     border-radius: 90px;
     text-align: center;
 }
+
