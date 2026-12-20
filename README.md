@@ -1,4 +1,5 @@
 # joshi7479_website
+<img width="1859" height="981" alt="Screenshot_20261220_163624" src="https://github.com/user-attachments/assets/78c92523-cc66-4238-8bc8-2fc1231182fe" />
 The souce code of my own website (joshi7479.fyi). 
 
 How to set it up for yourself?
@@ -30,3 +31,5 @@ So lets start (This one is for Linux/Debian)!
 The side is now running on 127.0.0.1:8090. You can now tunnel this port. If the side should be visible for other people in your home internet, change the ip in the server.py from 127.0.0.1 to 0.0.0.0.
 
 You should now see your side and can log in on /administration.
+
+Made by Joshi7479 with HTML, CSS, Python and Javascript.
